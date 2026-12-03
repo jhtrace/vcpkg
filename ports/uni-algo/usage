@@ -2,7 +2,3 @@ The package uni-algo provides CMake targets:
 
     find_package(uni-algo CONFIG REQUIRED)
     target_link_libraries(main PRIVATE uni-algo::uni-algo)
-
-The library enables UNI_ALGO_ENABLE_SAFE_LAYER in Debug only. Consumers must
-match this configuration: define NDEBUG in Release, leave it undefined in
-Debug, and do not define UNI_ALGO_ENABLE_SAFE_LAYER in Release.
