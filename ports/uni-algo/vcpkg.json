@@ -3,7 +3,7 @@
   "version-semver": "1.6.0",
   "description": "Unicode Algorithms Implementation",
   "homepage": "https://github.com/jhtrace/uni-algo",
-  "license": "Unlicense OR MIT",
+  "license": "(Unlicense OR MIT) AND Unicode-3.0",
   "dependencies": [
     {
       "name": "vcpkg-cmake",
